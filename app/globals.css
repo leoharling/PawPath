@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f2;
+  --foreground: #2d2a26;
+  --paw-green-50: #f0f7f0;
+  --paw-green-100: #d4ecd4;
+  --paw-green-200: #a8d9a8;
+  --paw-green-300: #7cc67c;
+  --paw-green-400: #4caf50;
+  --paw-green-500: #388e3c;
+  --paw-green-600: #2e7d32;
+  --paw-green-700: #1b5e20;
+  --paw-brown-50: #fdf5ee;
+  --paw-brown-100: #f5e6d3;
+  --paw-brown-200: #e8cca7;
+  --paw-brown-300: #d4a574;
+  --paw-brown-400: #b8864f;
+  --paw-brown-500: #8d6e63;
+  --paw-brown-600: #6d4c41;
+  --paw-brown-700: #4e342e;
+  --paw-neutral-50: #fafaf9;
+  --paw-neutral-100: #f5f2ee;
+  --paw-neutral-200: #e8e4de;
+  --paw-neutral-300: #d3cec7;
+  --paw-neutral-400: #a8a29e;
+  --paw-neutral-500: #78716c;
+  --paw-neutral-600: #57534e;
+  --paw-neutral-700: #3d3935;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-paw-green-50: var(--paw-green-50);
+  --color-paw-green-100: var(--paw-green-100);
+  --color-paw-green-200: var(--paw-green-200);
+  --color-paw-green-300: var(--paw-green-300);
+  --color-paw-green-400: var(--paw-green-400);
+  --color-paw-green-500: var(--paw-green-500);
+  --color-paw-green-600: var(--paw-green-600);
+  --color-paw-green-700: var(--paw-green-700);
+  --color-paw-brown-50: var(--paw-brown-50);
+  --color-paw-brown-100: var(--paw-brown-100);
+  --color-paw-brown-200: var(--paw-brown-200);
+  --color-paw-brown-300: var(--paw-brown-300);
+  --color-paw-brown-400: var(--paw-brown-400);
+  --color-paw-brown-500: var(--paw-brown-500);
+  --color-paw-brown-600: var(--paw-brown-600);
+  --color-paw-brown-700: var(--paw-brown-700);
+  --color-paw-neutral-50: var(--paw-neutral-50);
+  --color-paw-neutral-100: var(--paw-neutral-100);
+  --color-paw-neutral-200: var(--paw-neutral-200);
+  --color-paw-neutral-300: var(--paw-neutral-300);
+  --color-paw-neutral-400: var(--paw-neutral-400);
+  --color-paw-neutral-500: var(--paw-neutral-500);
+  --color-paw-neutral-600: var(--paw-neutral-600);
+  --color-paw-neutral-700: var(--paw-neutral-700);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Leaflet z-index fix */
+.leaflet-container {
+  z-index: 0;
+}
